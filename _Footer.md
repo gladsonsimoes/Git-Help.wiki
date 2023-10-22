@@ -2,7 +2,7 @@
 
 - <a href="https://git-scm.com/book/pt-br/v2/Come%C3%A7ando-Instalando-o-Git"><b> Instalar Git </b></a>
 
-- <a href="/guias/git-config.md"><b> Configurar conta de usuario e credenciais no git <b></a>
+- <a href="https://github.com/gladsonsimoes/Git/wiki/Configura%C3%A7%C3%A3o-do-git"><b> Configurar conta de usuario e credenciais no git <b></a>
 
 - <a href="/guias/README.md"><b> Guias básicos para usar o git <b></a>
 
