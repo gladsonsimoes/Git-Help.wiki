@@ -1,9 +1,15 @@
-****Criar um Repositório git ou Clonar****
-- #### <a href="comandos/comandos_de_uso/git_init.md"> Init - Inicializar um repositorio git localmente </a>
-- #### <a href="comandos/comandos_de_uso/git_clone.md"> Clone - Baixar repositório remoto </a> 
---- 
+<b> Init </b><br>
+Inicializar seu projeto como repositório git localmente
+~~~
+git init
+~~~
 
-****Sincronização:****
+<b> Clone </b><br>
+Baixar repositório remoto 
+~~~git
+git clone urldoRepositório
+~~~
+
 - #### <a href="/comandos/comandos_de_uso/git_remote.md"> Remote - criar conexao local com a remota </a>
 - #### <a href="/comandos/comandos_de_uso/git_pull.md"> Pull - atualizar a versão local de um repositório a partir de uma versão remota </a>
 - #### <a href="/comandos/comandos_de_uso/git_fetch.md"> Fetch - sincronizar os commits do repositório remoto </a>
