@@ -1,23 +1,3 @@
-<!-- GIT INIT -->
-<div>
-<h2 align="center"> git init </h2>
-<div align="center"><b> Inicializar seu projeto como repositório git localmente </b></div><br>
-        
-Inicializar repositorio local com o diretorio atual    
-~~~
-git init
-~~~
-Criar um repositorio local com nome de escolha
-~~~
-git init nameRepository        
-~~~        
-     
-</a>
-</div>
-<hr>
-<br>
-
-
 <!-- GIT CLONE -->                
 <div>     
 <h2 align="center"> git clone </h2>
@@ -42,58 +22,24 @@ git clone --recursive link_of_repo
 <hr>
 <br>
 
-<!-- GIT REMOTE -->
+<!-- GIT INIT -->
 <div>
-<a name="remote">
-<h2 align="center"> git remote </h2>
-<div align="center"><b> Criar conexão com o repositório remoto </b></div><br>
+<h2 align="center"> git init </h2>
+<div align="center"><b> Inicializar seu projeto como repositório git localmente </b></div><br>
         
-Comando para cria conexão com o repositório remoto:
+Inicializar repositorio local com o diretorio atual    
 ~~~
-git remote add origin https://github.com/yourUser/project.git
-~~~   
+git init
+~~~
+Criar um repositorio local com nome de escolha
+~~~
+git init nameRepository        
+~~~        
+     
 </a>
 </div>
 <hr>
 <br>
-
-<!-- GIT PULL -->
-<div>
-<h2 align="center"> git pull </h2>
-<div align="center"><b> aixar todas as alterações e arquivos que foram atualizado no repositório remoto </b></div><br>
-
-Baixar todas alterações de todas as branches:
-~~~
-git pull --all
-~~~
-
-Baixar as alterações da branch main na branch escolhida:
-~~~
-git pull origin main
-~~~
-        
-<b> Exemplo:  Quando você faz alterações e as modificações dos arquivos no repositório remoto e você deseja que estes arquivos atualizados estejam no repositório local. para isto utilizamos o git pull</b>        
-</a>
-</div>
-<hr>
-<br>
-
-<!-- GIT FETCH -->
-<div>
-<a name="fetch">
-<h2 align="center"> git fetch </h2>
-<div align="center"><b> Baixar histórico de alterações do repositório remoto </b></div><br>
-<br>
-        
-~~~
-git fetch
-~~~
-<b> Exemplo: Eu quero que todo o histórico de alterações que foram realizados no repositório remoto esteja no repositório local. para isso utilizamos o git fetch </b>        
-        
-</a>
-</div>
-<hr>
-<br> 
 
 <!-- GIT ADD -->
 <div>
@@ -156,6 +102,22 @@ git log
 </div>
 <hr>
 
+
+<!-- GIT REMOTE -->
+<div>
+<a name="remote">
+<h2 align="center"> git remote </h2>
+<div align="center"><b> Criar conexão com o repositório remoto </b></div><br>
+        
+Comando para cria conexão com o repositório remoto:
+~~~
+git remote add origin https://github.com/yourUser/project.git
+~~~   
+</a>
+</div>
+<hr>
+<br>
+
 <!-- GIT STATUS -->
 <div>
 <a name="status">
@@ -168,6 +130,72 @@ git status
 
 </a>      
 </div>
+
+<hr>
+
+<!-- GIT PUSH --> 
+<h2 align="center"> git push </h2>  
+<div align="center"><b> Enviar a confirmação do repositório local para o repositório remoto </b></div><br>
+<br>        
+  
+Envia as alterações para o repositório remoto  ( branch atual escolhida ):
+~~~
+git push
+~~~
+
+<p> Envia as alterações para o repositório remoto ( escolhendo a branch ) 
+
+~~~
+git push -u username [branch name]
+~~~
+
+Enviar uma ramificação por push para o repositório remoto
+~~~
+git push origin [branch name]
+~~~
+
+</p>
+</a>
+</div>
+<hr>
+
+<!-- GIT PULL -->
+<div>
+<h2 align="center"> git pull </h2>
+<div align="center"><b> aixar todas as alterações e arquivos que foram atualizado no repositório remoto </b></div><br>
+
+Baixar todas alterações de todas as branches:
+~~~
+git pull --all
+~~~
+
+Baixar as alterações da branch main na branch escolhida:
+~~~
+git pull origin main
+~~~
+        
+<b> Exemplo:  Quando você faz alterações e as modificações dos arquivos no repositório remoto e você deseja que estes arquivos atualizados estejam no repositório local. para isto utilizamos o git pull</b>        
+</a>
+</div>
+<hr>
+<br>
+
+<!-- GIT FETCH -->
+<div>
+<a name="fetch">
+<h2 align="center"> git fetch </h2>
+<div align="center"><b> Baixar histórico de alterações do repositório remoto </b></div><br>
+<br>
+        
+~~~
+git fetch
+~~~
+<b> Exemplo: Eu quero que todo o histórico de alterações que foram realizados no repositório remoto esteja no repositório local. para isso utilizamos o git fetch </b>        
+        
+</a>
+</div>
+<hr>
+<br> 
 
 <!-- GIT PUSH --> 
 <h2 align="center"> git push </h2>  
