@@ -1,11 +1,15 @@
 ****Configuração do git****
 
-### Adicionar conta do github no git:
+### Ver configurações do git:
 
-primeiro verifique se já tem um usuário github no git:
+configuração global
 ~~~
 git config --list --global
 ~~~
+
+### Adicionar conta do github no git:
+
+
 Caso o comando acima mostrar um <b> user.name </b> e o <b> user.email </b> remova. Mais abaixo desse Wiki tem o comando para remover conta do git, se não mostrar adicione o seu usuário git com o comando abaixo: 
 
 ****Username****
