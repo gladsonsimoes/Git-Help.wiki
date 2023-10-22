@@ -285,4 +285,6 @@ reverter alteração do commit
 ~~~
 git revert <hash do commit>
 ~~~
-Esse hash do commit pode ser obtido com o `git log -- oneline`
+- Esse hash do commit pode ser obtido com o `git log -- oneline`.
+- Depois de reverter irá aparecer uma mensagem no console que você pode sair com o <b> shif + q <b>
+
