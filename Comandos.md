@@ -92,6 +92,7 @@ git fetch
         
 </a>
 </div>
+<hr>
 <br> 
 
 <!-- GIT ADD -->
@@ -131,6 +132,7 @@ git add -A
 </p>        
 </a>
 </div>
+<hr>
 
 <!-- GIT COMMIT -->
 <div>
@@ -152,6 +154,7 @@ git log
 
 </a>
 </div>
+<hr>
 
 <!-- GIT STATUS -->
 <div>
@@ -193,6 +196,7 @@ git push origin [branch name]
 </p>
 </a>
 </div>
+<hr>
 
 <!-- GIT LOG -->
 <div>
@@ -206,72 +210,66 @@ git log
 
 </a>      
 </div>
+<hr>
 
 <!-- GIT BRANCH -->
 <div>
-<a name="branch">
-<br>
 <h2 align="center"> git branch </h2>
 <h4 align="center"> Ramificações do git </h4>        
 <br>
 
-#### Ver branches remotas:
+Ver branches remotas:
 ~~~
 git branch -r
 ~~~
 
-### Sicronizar as branches remota 
+Sicronizar as branches remota:
 ~~~
 git branch -a
 ~~~
 
-#### Ver branches local              
+Ver branches local:    
 ~~~      
 git branch  
 ~~~
 
-#### criar uma nova branch
+criar uma nova branch:
 ~~~
 git branch [nome-da-branch]
 ~~~    
 
-</a> 
+<hr>
 
 <!-- GIT CHECKOUT --> 
-<a name="checkout">
-<br>
 <h2 align="center"> git checkout </h2>
 <h4 align="center"> Selecionar Branch </h4>        
 <br>
         
-#### selecionar uma branch
+selecionar uma branch
 ~~~  
 git checkout nomeDaBranch 
 ~~~  
 
-#### voltar para ultima branch selecionada
+voltar para ultima branch selecionada
 ~~~ 
 git checkout -  
 ~~~
-        
-</a>
+
+<hr>
 
 <!-- GIT MERGE --> 
-<a name="merge">
-<br>
 <h2 align="center"> git merge </h2>
 <h4 align="center"> Mesclar Ramificação - Merge Branch </h4>        
 <br>
         
-#### Mesclagem  de uma branch na branch atual
+Mesclagem  de uma branch na branch atual
 ~~~
 git merge [nome da branch]
 ~~~
 
-#### Faz um merge de uma branch em outra branch  
+Faz um merge de uma branch em outra branch  
 ~~~  
 git merge [source branch] [branch alvo]  
 ~~~  
-        
-</a>  
+
 </div>
