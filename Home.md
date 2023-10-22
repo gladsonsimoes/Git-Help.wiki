@@ -1,6 +1,4 @@
-Welcome to the Git wiki!
-<div><h1> Git <img align="right" width="50px" src="
-![image](https://github.com/gladsonsimoes/Git/assets/99969693/00d51f9f-d8c1-4ad0-921d-184bde4bf7ac)
+<div><h1> Git <img align="right" width="50px" src="https://github.com/gladsonsimoes/Git/assets/99969693/00d51f9f-d8c1-4ad0-921d-184bde4bf7ac
 "></h1></div>
 
 Manual do git feito por mim (alguns são oficial do git) com alguns guias para ajudar que está começando ou reelembrar de como que usa, mais abaixo tem os comandos basicamente usado para projetos git 
