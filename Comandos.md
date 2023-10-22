@@ -82,7 +82,7 @@ git pull origin main
 <div>
 <a name="fetch">
 <h2 align="center"> git fetch </h2>
-<h4 align="center"> Baixar todo o histórico de alterações do repositório remoto</h4>
+<div align="center"><b> Baixar histórico de alterações do repositório remoto </b></div><br>
 <br>
         
 ~~~
@@ -99,7 +99,7 @@ git fetch
 <div>
 <a name="addFiles"></a>
 <h2 align="center"> git add </h2>  
-<h4 align="center"> Adicionar novos arquivos e as alterações </h4>          
+<div align="center"><b> Adicionar novos arquivos e as alterações </b></div><br>
 <br>
         
 <p> Arquivo específico: 
@@ -136,11 +136,11 @@ git add -A
 
 <!-- GIT COMMIT -->
 <div>
-<a name="commit">
 
-<h2 align="center"> git commit </h2>  
-<h4 align="center"> Confirmação das alterações </h4>
-<p> realizar um commit do arquivo </p>
+<h2 align="center"> git commit </h2> 
+<div align="center"><b> Confirmação das alterações </b></div><br>
+
+<p> realizar um commit do arquivo: </p>
 
 ~~~git
 git commit -a -m “mensagem do commit”
@@ -160,7 +160,7 @@ git log
 <div>
 <a name="status">
 <h2 align="center"> git status </h2>  
-<h4 align="center"> ver arquivos confirmados </h4>
+<div align="center"><b> ver arquivos confirmados </b></div><br>
 
 ~~~git
 git status
@@ -169,12 +169,9 @@ git status
 </a>      
 </div>
 
-<!-- GIT PUSH -->
-<div>
-<a name="push">
-<br> 
+<!-- GIT PUSH --> 
 <h2 align="center"> git push </h2>  
-<h4 align="center"> Enviar a confirmação do repositório local para o repositório remoto </h4>  
+<div align="center"><b> Enviar a confirmação do repositório local para o repositório remoto </b></div><br>
 <br>        
   
 Envia as alterações para o repositório remoto  ( branch atual escolhida ):
@@ -202,7 +199,7 @@ git push origin [branch name]
 <div>
 <a name="status">
 <h2 align="center"> git log </h2>  
-<h4 align="center"> ver as ultimas confirmações </h4>
+<div align="center"><b> ver as ultimas confirmações </b></div><br>
 
 ~~~git
 git log
@@ -215,7 +212,7 @@ git log
 <!-- GIT BRANCH -->
 <div>
 <h2 align="center"> git branch </h2>
-<h4 align="center"> Ramificações do git </h4>        
+<div align="center"><b> Ramificações do git </b></div><br>    
 <br>
 
 Ver branches remotas:
@@ -242,7 +239,7 @@ git branch [nome-da-branch]
 
 <!-- GIT CHECKOUT --> 
 <h2 align="center"> git checkout </h2>
-<h4 align="center"> Selecionar Branch </h4>        
+<div align="center"><b> Selecionar Branch</b></div><br>          
 <br>
         
 selecionar uma branch
@@ -259,7 +256,7 @@ git checkout -
 
 <!-- GIT MERGE --> 
 <h2 align="center"> git merge </h2>
-<h4 align="center"> Mesclar Ramificação - Merge Branch </h4>        
+<div align="center"><b>  Mesclar Ramificação - Merge Branch </b></div><br>  
 <br>
         
 Mesclagem  de uma branch na branch atual
