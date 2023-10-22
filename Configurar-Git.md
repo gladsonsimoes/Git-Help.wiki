@@ -4,7 +4,7 @@
 
 listar todas as configurações
 ~~~
-git config
+git config --list
 ~~~
 
 listar configuração global
