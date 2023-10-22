@@ -41,6 +41,21 @@ git init nameRepository
 <hr>
 <br>
 
+<!-- GIT REMOTE -->
+<div>
+<a name="remote">
+<h2 align="center"> git remote </h2>
+<div align="center"><b> Criar conexão com o repositório remoto </b></div><br>
+        
+Comando para cria conexão com o repositório remoto:
+~~~
+git remote add origin https://github.com/yourUser/project.git
+~~~   
+</a>
+</div>
+<hr>
+<br>
+
 <!-- GIT ADD -->
 <div>
 <a name="addFiles"></a>
@@ -101,22 +116,6 @@ git log
 </a>
 </div>
 <hr>
-
-
-<!-- GIT REMOTE -->
-<div>
-<a name="remote">
-<h2 align="center"> git remote </h2>
-<div align="center"><b> Criar conexão com o repositório remoto </b></div><br>
-        
-Comando para cria conexão com o repositório remoto:
-~~~
-git remote add origin https://github.com/yourUser/project.git
-~~~   
-</a>
-</div>
-<hr>
-<br>
 
 <!-- GIT STATUS -->
 <div>
