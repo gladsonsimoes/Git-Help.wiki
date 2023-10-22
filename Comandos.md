@@ -159,6 +159,39 @@ git push origin [branch name]
 </div>
 <hr>
 
+<!-- GIT LOG -->
+<div>
+<a name="status">
+<h2 align="center"> git log </h2>  
+<div align="center"><b> ver as ultimas confirmações </b></div><br>
+
+~~~git
+git log
+~~~
+
+Para ver nosso histórico de commits, primeiro, precisamos usar
+~~~
+git log -- oneline
+~~~
+
+</a>      
+</div>
+<hr>
+
+<!-- GIT REVERT -->
+<h2 align="center"> git Revert </h2>
+<div align="center"><b>  Desfazer Alterações </b></div><br>  
+
+reverter alteração do commit 
+~~~
+git revert <hash do commit>
+~~~
+- Esse hash do commit pode ser obtido com o `git log -- oneline`.
+- Depois de reverter irá aparecer uma mensagem no console que você pode sair com o <b> shif + q <b>
+
+<hr>
+
+
 <!-- GIT PULL -->
 <div>
 <h2 align="center"> git pull </h2>
@@ -197,50 +230,6 @@ git fetch
 <hr>
 <br> 
 
-<!-- GIT PUSH --> 
-<h2 align="center"> git push </h2>  
-<div align="center"><b> Enviar a confirmação do repositório local para o repositório remoto </b></div><br>
-<br>        
-  
-Envia as alterações para o repositório remoto  ( branch atual escolhida ):
-~~~
-git push
-~~~
-
-<p> Envia as alterações para o repositório remoto ( escolhendo a branch ) 
-
-~~~
-git push -u username [branch name]
-~~~
-
-Enviar uma ramificação por push para o repositório remoto
-~~~
-git push origin [branch name]
-~~~
-
-</p>
-</a>
-</div>
-<hr>
-
-<!-- GIT LOG -->
-<div>
-<a name="status">
-<h2 align="center"> git log </h2>  
-<div align="center"><b> ver as ultimas confirmações </b></div><br>
-
-~~~git
-git log
-~~~
-
-Para ver nosso histórico de commits, primeiro, precisamos usar
-~~~
-git log -- oneline
-~~~
-
-</a>      
-</div>
-<hr>
 
 <!-- GIT BRANCH -->
 <div>
@@ -305,14 +294,5 @@ git merge [source branch] [branch alvo]
 </div>
 
 <hr>
-<!-- GIT REVERT -->
-<h2 align="center"> git Revert </h2>
-<div align="center"><b>  Desfazer Alterações </b></div><br>  
 
-reverter alteração do commit 
-~~~
-git revert <hash do commit>
-~~~
-- Esse hash do commit pode ser obtido com o `git log -- oneline`.
-- Depois de reverter irá aparecer uma mensagem no console que você pode sair com o <b> shif + q <b>
 
