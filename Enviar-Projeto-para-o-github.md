@@ -2,7 +2,7 @@ Passo a passo de enviar seu Projeto para o github
 
 1 - Criar o repositório remoto no github para guardar seu projeto ( quando for criar não adicione o README e o .gitignore )
 
-2 - Configure sua conta do github no git 
+2 - <a href="https://github.com/gladsonsimoes/Git/wiki/Adicionar-sua-conta-no-git"> Adicione sua conta no git </a>
 
 3 - Abra o terminal e selecione o diretório raiz do seu projeto em seu dispositivo e inicialize como repositório git com o comando `git init`
 
