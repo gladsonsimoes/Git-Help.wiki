@@ -29,4 +29,4 @@ git commit -m "first commit"
 git push -u origin main
 ~~~
 
-8 - Coloque seu username e sua senha <b> (a senha tem que ser o token Criado no github ) </b>
+8 - Caso não tenha autenticação Coloque seu username e sua senha <b> (a senha tem que ser o token Criado no github ) </b>
