@@ -205,6 +205,11 @@ git push origin [branch name]
 git log
 ~~~
 
+Para ver nosso histórico de commits, primeiro, precisamos usar
+~~~
+git log -- oneline
+~~~
+
 </a>      
 </div>
 <hr>
@@ -270,3 +275,14 @@ git merge [source branch] [branch alvo]
 ~~~  
 
 </div>
+
+<hr>
+<!-- GIT REVERT -->
+<h2 align="center"> git Revert </h2>
+<div align="center"><b>  Desfazer Alterações </b></div><br>  
+
+reverter alteração do commit 
+~~~
+git revert <hash do commit>
+~~~
+Esse hash do commit pode ser obtido com o `git log -- oneline`
