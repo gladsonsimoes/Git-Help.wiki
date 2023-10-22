@@ -1,15 +1,33 @@
 ****Configuração do git****
-- #### <a href="arquives/adicionar_usuario.md"> Adicionar Usuario no git </a>
-- #### <a href="arquives/remover_usuario.md"> Remover Usuario no git</a>
+
+### Adicionar conta do github no git:
+
+primeiro verifique se já tem um usuário github no git:
+~~~
+git config --list --global
+~~~
+Caso o comando acima mostrar um <b> user.name </b> e o <b> user.email </b> remova. Mais abaixo desse Wiki tem o comando para remover conta do git, se não mostrar adicione o seu usuário git com o comando abaixo: 
+
+****Username****
+~~~
+git config -–global user.name youruserNameGithub
+~~~
+No campo <b> youruserNameGithub </b> troque pelo seu username da sua conta do github 
+
+****Email:****
+~~~
+git config -–global user.email youremail@email.com
+~~~
+
+no campo <b> youremail@email.com </b> coloque seu email que será utilizado para os commits <br><br>
+<b> ATENÇÃO sobre o EMAIL: </b> na parte de configuração de email: https://github.com/settings/emails <b> desmarque </b> a opção <b> Keep my email addresses private </b> com ele marcado os commits não serão efetuado com sucesso!
 
 ---
-****Credencial****
-- #### <a href="arquives/create-token.md"> Criar token no github para ser usada como senha, e autenticação de conta no git </a>
----
-****Outhers****
-- #### <a href="https://docs.github.com/pt/authentication/managing-commit-signature-verification/signing-commits"> Verificar Commits </a>
----
-****Sites e Referencies****
-- #### <a href="https://www.freecodecamp.org/portuguese/news/como-resolver-o-problema-de-o-git-pedir-sempre-as-credenciais-do-usuario/"> Como resolver o problema de o git pedir sempre as credenciais do usuario </a>
-- #### <a href="https://www.alura.com.br/artigos/nova-exigencia-do-git-de-autenticacao-por-token-o-que-e-o-que-devo-fazer"> Autenticação por token </a>
-- #### <a href="https://horadecodar.com.br/como-remover-as-credenciais-do-git/"> Remover Credenciais do Git </a>
+
+## Remover conta git:
+
+para remover:
+~~~
+git config --global --unset user.name
+git config --global --unset user.email
+~~~
