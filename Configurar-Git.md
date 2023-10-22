@@ -2,7 +2,12 @@
 
 ### Ver configurações do git:
 
-configuração global
+listar todas as configurações
+~~~
+git config
+~~~
+
+listar configuração global
 ~~~
 git config --list --global
 ~~~
