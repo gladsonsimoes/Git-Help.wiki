@@ -9,9 +9,9 @@ Manual do git para ajudar em projetos git
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token"> Criar Token no github </a>
 ---
 ****Primeiros passos****
-- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b>Enviar um novo projeto para o Github </b></a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b>Enviando um projeto local para o Github </b></a>
 
-- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Clonar-Projeto-do-Github"><b> Clonar projeto do Github </b></a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Clonar-Projeto-do-Github"><b> Clonando projeto do Github </b></a>
 
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Como-Enviar-arquivos-do-Reposit%C3%B3rio-Clonado">  Enviando alterações do projeto clonado para o github </a>
 
