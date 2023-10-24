@@ -13,6 +13,9 @@ Manual do git para ajudar em projetos git
 
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Clonar-Projeto-do-Github"><b> Clonar projeto do Github </b></a>
 
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Como-Enviar-arquivos-do-Reposit%C3%B3rio-Clonado">  Enviando alterações do projeto clonado para o github </a>
+
+
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Ignorar-Commits-gitignore"><b> Ignorar Alterações - gitignore </b></a>
 
 
