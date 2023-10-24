@@ -2,13 +2,13 @@
 
 ****1. adicione seu Username do github****
 ~~~
-git config -–global user.name youruserNameGithub
+git config --global user.name youruserNameGithub
 ~~~
 -  No campo <b> youruserNameGithub </b> troque pelo seu username da sua conta do github 
 ---
 ****2. Adicione seu Email do github**** 
 ~~~
-git config -–global user.email youremail@email.com
+git config --global user.email youremail@email.com
 ~~~
 - no campo <b> youremail@email.com </b> coloque seu email que será utilizado para os commits
 - <b> ATENÇÃO sobre o EMAIL: </b> na parte de configuração de email: https://github.com/settings/emails <b> desmarque </b> a opção <b> Keep my email addresses private </b> com ele marcado os commits não serão efetuado com sucesso!
