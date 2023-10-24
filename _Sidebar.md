@@ -1,6 +1,7 @@
-### <a href="https://github.com/gladsonsimoes/Git-Help/wiki"> Página Inicial </a>
+<div align="center"><h3><a href="https://github.com/gladsonsimoes/Git-Help/wiki"> Página Inicial </a></h3></div>
 
-****Instalação e Configuração****
+<hr>
+<b>Instalação e Configuração</b>
 
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Instalar-Git"> Instalação do Git </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Adicionar-conta-no-git">Adicionar conta no git </a>
