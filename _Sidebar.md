@@ -6,15 +6,18 @@
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Adicionar-conta-no-git">Adicionar conta no git </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Salvar-credenciais-no-git"> Definir salvamento de credencial </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token"> Criar Token no github </a>
-
 ---
-
 ****Primeiros passos****
-- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b>Enviar um novo projeto para o Github </b></a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b> Enviando um projeto local para o Github </b></a>
 
-- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Clonar-Projeto-do-Github"><b> Clonar projeto do Github </b></a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Clonar-Projeto-do-Github"><b> Clonando seu projeto do Github </b></a>
 
-- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Como-Enviar-arquivos-do-Reposit%C3%B3rio-Clonado">  Enviando alterações do projeto clonado para o github </a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Como-Enviar-arquivos-do-Reposit%C3%B3rio-Clonado">  Enviando alterações do seu projeto clonado para o github </a>
 
-- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Ignorar-Commits-gitignore"><b> Ignorar Alterações - gitignore </b></a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Ignorar-Commits-gitignore"><b> Ignorando Alterações - gitignore </b></a>
+
+
+
+
+
 
