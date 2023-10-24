@@ -5,7 +5,9 @@ Manual do git feito por mim (alguns são oficial do git) com alguns guias para a
 
 - <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Configurar-Git"><b> Configurar git <b></a>
 
-- <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github">Enviar um novo projeto para o Github </a>
+- <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b>Enviar um novo projeto para o Github </b></a>
+
+- <a href=""><b> Clonar projeto do Github </b></a>
 
 - <a href="/guias/arquives/remover_alterações_futuras_gitingnore.md"><b>Ignorar alterações futuras no gitignore</b></a>
 <!-- - <a href="comandos/README.md"><b> Ver todos os comandos do git</b> </a> -->
