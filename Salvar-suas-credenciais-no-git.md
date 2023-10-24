@@ -1,6 +1,6 @@
 Você pode salvar com esse comando
 ~~~
-git config credential.helper store
+git config --global credential.helper store
 ~~~
 
 ou:
