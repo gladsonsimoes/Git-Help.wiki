@@ -19,3 +19,16 @@ git config --list
 ~~~
 - user.name deve estar com o seu username do github
 - user.email deve estar com o email que está no github para receber os commits
+---
+****4. Salvar credential caso peça username e senha**** 
+Salvar de forma permanente
+~~~
+git config --global credential.helper store
+~~~
+
+Salvar de forma temporária
+~~~
+git config credential.helper 'cache --timeout=600'
+~~~
+
+quando for realizar seu `git push` ou `git clone` irá pedir seu username e senha ( a senha é um token que tem que ser criado )
