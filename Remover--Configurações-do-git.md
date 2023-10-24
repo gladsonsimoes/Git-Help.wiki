@@ -31,6 +31,7 @@ git config --unset --global safe.directory
 
 1. acesse o arquivo `.gitconfig`
 2. remova as configurações que pretende remover
+3. salve o arquivo `ctrl + s`
 
 ---
 ### Remover todas as configurações do git
