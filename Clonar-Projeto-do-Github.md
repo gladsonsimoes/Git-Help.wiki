@@ -23,3 +23,7 @@ git fetch --prune --all
 ~~~
 
 O comando Fetch irá pegar todo o histórico de alterações no repositório remoto
+
+
+****6 - pronto você tem o seu projeto clonado e você agora pode fazer alteração e envia-lá para o github , para sincronizar o repositório clonado com o repositório remoto utilizamos o comando `git pull` para pegar todas as alterações do repositório remoto e traze-las para o repositório clonado****
+
