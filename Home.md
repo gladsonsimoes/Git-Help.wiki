@@ -11,9 +11,7 @@ Manual do git feito por mim (alguns são oficial do git) com alguns guias para a
 
 - <a href=""><b> Clonar projeto do Github </b></a>
 
-- <a href="/guias/arquives/remover_alterações_futuras_gitingnore.md"><b>Ignorar alterações futuras no gitignore</b></a>
-<!-- - <a href="comandos/README.md"><b> Ver todos os comandos do git</b> </a> -->
-<!-- - <a href="https://github.com/gladsonsimoes/git/blob/main/Configura%C3%A7%C3%A3o%26Diret%C3%B3rio.md"><b> Configurar conta e comandos de pasta</b></a> -->
+- <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Ignorar-Commits-gitignore"><b> Ignorar Alterações - gitignore </b></a>
 
 
 
