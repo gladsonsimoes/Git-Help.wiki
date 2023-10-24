@@ -28,4 +28,4 @@ No caso da imagem abaixo eu criei sem arquivo nenhum
 ![image](https://github.com/gladsonsimoes/Git-Help/assets/99969693/4e91a6b7-3a1c-4f43-8412-f35edd688a11)
 
 
-<b> Pronto agora você pode enviar seu projeto da sua máquina para seu repositório remoto do github vazio </b>
+<b> Pronto agora você pode enviar seu projeto da sua máquina para seu repositório remoto do github vazio , <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"> tutorial de como enviar seu projeto para o repositório vazio do github </a></b>
