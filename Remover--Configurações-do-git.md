@@ -9,27 +9,27 @@
 abaixo estão os comandos para remover as configurações mais usadas do git. <br>
 caso não de certo remova a configuração no arquivo `.gitconfig`
 
-Remover username
+****Remover username****
 ~~~
 git config --unset --global user.name
 ~~~
 
-Remover email de commits
+****Remover email de commits****
 ~~~
 git config --unset --global user.email
 ~~~
 
-Remover salvamento de credencial
+****Remover salvamento de credencial****
 ~~~
 git config --unset --global credential.helper
 ~~~
 
-Remover salvamento de credencialStore 
+****Remover salvamento de credencialStore**** 
 ~~~
 git config --unset --global credential.credentialStore 
 ~~~
 
-Remover definição de diretório seguro
+****Remover definição de diretório seguro****
 ~~~
 git config --unset --global safe.directory
 ~~~
