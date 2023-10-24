@@ -1,4 +1,4 @@
-Nesta página veremos como enviar seu projeto local que você tem para o github, mas para isso dar certo veja os requisitos abaixo logo depois tem a instrução.
+Nesta página veremos como enviar seu projeto local que você tem para o github, mas para isso dar certo veja os requisitos abaixo, logo depois tem a instrução.
 
 ---
 Requisitos:
