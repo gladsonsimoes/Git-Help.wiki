@@ -1,4 +1,4 @@
-1. Salvar sua credenciais:
+### 1 - Definir salvamento de sua credencial:
 
 - Salvar de forma permanente
 ~~~
@@ -7,10 +7,10 @@ git config --global credential.helper store
 
 - Salvar temporariamente:
 ~~~
-git config credential.helper 'cache --timeout=600'
+git config --global credential.helper 'cache --timeout=600'
 ~~~
 
-2. Definir de que jeito irá se salvo suas credenciais:
+### 2 - Definir de que jeito irá se salvo suas credenciais:
 
 Você pode escolher uma das opções listadas para armazenar suas credenciais. Vou explicar um pouco sobre cada uma:
 
