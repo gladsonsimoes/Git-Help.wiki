@@ -14,7 +14,7 @@ como exemplo vai ter um helper vazio que você não consegue remover:
     helper = manager
 ~~~
 
-Abaixo estão os comandos para remover as configurações mais usadas do git. <br>
+Comandos para remover as configurações mais usadas do git. <br>
 
 
 ****Remover username****
