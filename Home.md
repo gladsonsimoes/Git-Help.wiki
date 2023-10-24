@@ -3,11 +3,9 @@ Manual do git feito por mim (alguns são oficial do git) com alguns guias para a
 
 - <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Instalar-Git"><b> Instalar Git </b></a>
 
-- <a href="https://github.com/gladsonsimoes/Git/wiki/Configura%C3%A7%C3%A3o-do-git"><b> Configurar git <b></a>
+- <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Configurar-Git"><b> Configurar git <b></a>
 
-- <a href="https://github.com/gladsonsimoes/Git/wiki/Enviar-Projeto-para-o-github">Enviar um novo projeto para o Github </a>
-
-- <a href="/guias/README.md"><b> Guias básicos para usar o git <b></a>
+- <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github">Enviar um novo projeto para o Github </a>
 
 - <a href="/guias/arquives/remover_alterações_futuras_gitingnore.md"><b>Ignorar alterações futuras no gitignore</b></a>
 <!-- - <a href="comandos/README.md"><b> Ver todos os comandos do git</b> </a> -->
