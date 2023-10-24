@@ -1,6 +1,4 @@
-Manual do git para ajudar em projetos git
-
-- <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Instalar-Git"><b> Instalação do Git </b></a>
+- ### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Instalar-Git"><b> Instalação do Git </b></a>
 
 - <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Configurar-Git"><b> Configurar git <b></a>
 
