@@ -29,9 +29,9 @@ git config --unset --global credential.helper
 git config --unset --global credential.credentialStore 
 ~~~
 
-****Remover definição de diretório seguro (caso mais de um remova no `.gitconfig`)****
+****Remover definição de diretório seguro****
 ~~~
-git config --unset --global safe.directory 
+git config --unset --global safe.directory <diretório>
 ~~~
 
 ---
