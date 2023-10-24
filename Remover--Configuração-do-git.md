@@ -1,5 +1,4 @@
-### Remover todas as configurações globais do git do computador
-
+### Remover todas as configurações do git do computador via terminal git:
 ~~~
 git config --unset --global user.name
 git config --unset --global user.email
@@ -7,8 +6,8 @@ git config --unset --global credential.helper
 git config --unset --global credential.credentialStore 
 git config --unset --global safe.directory
 ~~~
-
-### Remover uma configuração global em especifico
+---
+### Remover uma configuração em especifico
 Os comandos acima removem <b> todas </b> configurações globais mais usadas , mas se caso queira remover separadamente você pode usar os comandos de forma separada:
 
 Remover username
@@ -35,3 +34,8 @@ Remover definição de diretório seguro
 ~~~
 git config --unset --global safe.directory
 ~~~
+---
+### Remover configurações no arquivo de configuração do git `.gitconfig`
+
+1. acesse o arquivo `.gitconfig`
+2. remova as configurações que pretende remover
