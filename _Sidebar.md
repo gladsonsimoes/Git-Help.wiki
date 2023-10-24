@@ -3,7 +3,7 @@
 ****Instalação e Configuração****
 
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Instalar-Git"> Instalação do Git </a>
-- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Configurar-Git">Adicionar conta no git </a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Adicionar-conta-no-git">Adicionar conta no git </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Salvar-credenciais-no-git"> Definir salvamento de credencial </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token"> Criar Token no github </a>
 
