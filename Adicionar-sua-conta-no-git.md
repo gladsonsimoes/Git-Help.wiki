@@ -15,7 +15,7 @@ git config -–global user.email youremail@email.com
 ---
 ****3. Verifique se foi colocado corretamente**** 
 ~~~
-git config --list
+git config --list --global
 ~~~
 - user.name deve estar com o seu username do github
 - user.email deve estar com o email que está no github para receber os commits
