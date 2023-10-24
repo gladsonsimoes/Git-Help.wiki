@@ -20,7 +20,7 @@ Remover email de commits
 git config --unset --global user.email
 ~~~
 
-Remover salvamento de credencial
+Remover salvamento de credencial (mesmo removendo essa configuração pode ser que ainda salve sua conta , caso tenha usado com o token é só gerar um novo código de token ou remover)
 ~~~
 git config --unset --global credential.helper
 ~~~
