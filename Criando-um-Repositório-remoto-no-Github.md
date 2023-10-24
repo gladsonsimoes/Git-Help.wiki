@@ -17,7 +17,15 @@
 
 <b> 5 - Inicializar o repositório com arquivo </b><br>
 
-Nesta parte deixe desmarcado caso queira enviar seu projeto da sua máquina com `git init`, se caso marcar poderá fazer alteração na sua máquina com o `git clone` , nesta parte você pode criar o README.md ( muito usado para documentação ) , .gitignore (usado para ignorar commits ) e uma licensa 
+Nesta parte recomendo que deixe desmarcado caso queira enviar seu projeto da sua máquina com `git init`
 
 ![image](https://github.com/gladsonsimoes/Git-Help/assets/99969693/5743e77a-e1fc-4c39-9433-b85cab52bc32)
 
+<b> 6 - Repositório Criado </b>
+
+No caso da imagem abaixo eu criei sem arquivo nenhum
+
+![image](https://github.com/gladsonsimoes/Git-Help/assets/99969693/4e91a6b7-3a1c-4f43-8412-f35edd688a11)
+
+
+<b> Pronto agora você pode enviar seu projeto da sua máquina para seu repositório remoto do github vazio </b>
