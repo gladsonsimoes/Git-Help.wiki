@@ -1,4 +1,4 @@
-### Adicionar conta no git
+## Adicionando conta do github no git
 
 ****1. adicione seu Username do github****
 ~~~
