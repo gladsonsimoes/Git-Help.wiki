@@ -6,6 +6,7 @@
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Adicionar-conta-no-git">Adicionar conta no git </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Salvar-credenciais-no-git"> Definir salvamento de credencial </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token"> Criar Token no github </a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Remover-Configuracao-git"> Remover configurações do git </a>
 ---
 ****Primeiros passos****
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b> Enviando projeto local para o Github</b></a>
