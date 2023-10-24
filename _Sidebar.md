@@ -10,6 +10,8 @@
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Remover-Configuracao-git"> Remover configurações do git </a>
 ---
 ****Primeiros passos****
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criando-um-Reposit%C3%B3rio-remoto-no-Github"> Criando repositório no github </a>
+
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b> Enviando projeto local para o Github</b></a>
 
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Clonar-Projeto-do-Github"><b> Clonando seu projeto do Github </b></a>
