@@ -1,3 +1,5 @@
+Em certa situações você precisa remover sua conta do git , para remover tem duas alternativas que é removendo as configurações no arquivo de configuração do git ou via terminal, veja a seguir como remove nessas duas alternativas:
+
 ### Remover configurações no arquivo de configuração do git 
 
 1. acesse o arquivo `.gitconfig`
