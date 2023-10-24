@@ -6,14 +6,6 @@
 ---
 
 ### Remover configurações via terminal
-ATENÇÃO: pode acontecer de ter mais de uma configuração como o `credential.helper` nesse caso remova a configuração no arquivo `.gitconfig`
-como exemplo vai ter um helper vazio que você não consegue remover:
-~~~gitconfig
-[credential]
-    helper = 
-    helper = manager
-~~~
-
 Comandos para remover as configurações mais usadas do git. <br>
 
 
