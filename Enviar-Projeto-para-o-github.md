@@ -42,3 +42,5 @@ git push -u origin main
 9 - na autenticação Coloque seu username e sua senha <b> (a senha tem que ser o token criado no github , <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token">como criar token no github </a>) </b>
 
 10 - caso não tenha configurado para permanecer a autenticação <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Salvar-credenciais-no-git"> veja como salvar sua credencial do git </a>
+
+11 - pronto agora seu projeto foi salvo no github , você pode clonar do github para qualquer máquina ,  veja: <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Clonar-Projeto-do-Github"> clonando seu projeto do github </a>
