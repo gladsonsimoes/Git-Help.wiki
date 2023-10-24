@@ -5,8 +5,6 @@ Manual do git para ajudar em projetos git
 
 - <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Configurar-Git"><b> Configurar git <b></a>
 
-- <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Comandos"><b> Comandos </b></a>
-
 - <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b>Enviar um novo projeto para o Github </b></a>
 
 - <a href=""><b> Clonar projeto do Github </b></a>
