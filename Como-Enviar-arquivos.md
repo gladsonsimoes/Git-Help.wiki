@@ -7,7 +7,7 @@
 git add .
 ~~~
 
-- Adicionar somente de um arquivo em especifico
+- Adicionar somente um arquivo em especifico
 ~~~
 git add arquive
 ~~~
