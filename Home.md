@@ -1,11 +1,14 @@
 
 Manual do git para ajudar em projetos git
 
-**** Instalação e Configuração****
-- <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Instalar-Git"><b> Instalação do Git </b></a>
+****Instalação e Configuração****
 
-- <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Configurar-Git"><b> Configurar git <b></a>
-
+- ##### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Instalar-Git"> Instalação do Git </a>
+- ##### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Configurar-Git">Adicionar conta no git </a>
+- ##### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Salvar-credenciais-no-git"> Definir salvamento de credencial </a>
+- ##### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token"> Criar Token no github </a>
+---
+****Primeiros passos****
 - <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b>Enviar um novo projeto para o Github </b></a>
 
 - <a href=""><b> Clonar projeto do Github </b></a>
