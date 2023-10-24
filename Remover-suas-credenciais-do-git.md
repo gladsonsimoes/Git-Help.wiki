@@ -4,7 +4,7 @@ Comando para remover suas credenciais
 git config --global --unset credential.helper
 ~~~
 
-caso de erro verifique se há somente um `helper`:
+<b> Em Caso de erro verifique se há somente um `helper`:</b>
 
 ### Editar no arquivo:
 
