@@ -7,7 +7,7 @@ Manual do git para ajudar em projetos git
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Adicionar-conta-no-git">Adicionar conta no git </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Salvar-credenciais-no-git"> Definir salvamento de credencial </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token"> Criar Token no github </a>
-- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Remover--Configura%C3%A7%C3%B5es-do-git"> Remover configurações do git </a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Remover-Configuracao-git"> Remover configurações do git </a>
 ---
 ****Primeiros passos****
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b> Enviando um projeto local para o Github </b></a>
