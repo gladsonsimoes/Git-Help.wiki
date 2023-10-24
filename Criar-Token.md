@@ -1,6 +1,4 @@
-## Criar Token 
-
-### os tokens podem ser usado como senha para authenticação do git da sua maquina
+Atualmente o github retirou do metódo de autenticação a senha , agora para fazer autenticação no git tem que ter o código do token que você precisa criar no github para colocar como senha.
 
 1 - Acesse com o seu github: https://github.com/settings/tokens 
 
