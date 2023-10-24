@@ -10,6 +10,7 @@ Você pode escolher uma das opções listadas para armazenar suas credenciais. V
 
 Para configurar uma das opções, você pode usar os seguintes comandos Git:
 
+<b> Para Entrar com sua conta em um navegador: </b>
 ```bash
 git config --global credential.credentialStore secretservice
 ```
