@@ -24,7 +24,7 @@ git config --list --global
 
 quando for realizar seu `git push` ou `git clone` irá pedir seu username e senha ( a senha é um token que tem que ser criado no github ), para que possa ser salvo e não ficar pedindo toda hora seu <b> userName </b> e sua senha você pode fazer assim: 
 
-Salvar de forma permanente (recomendável para seu computador pessoal, mesmo removendo essa configuração pode ser que ainda salve sua conta , caso tenha usado com o token é só gerar um novo código de token ou remover)
+Salvar de forma permanente (recomendável para seu computador pessoal)
 ~~~
 git config --global credential.helper store
 ~~~
