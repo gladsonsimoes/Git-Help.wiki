@@ -7,7 +7,7 @@
 
 ### Remover configurações via terminal
 abaixo estão os comandos para remover as configurações mais usadas do git. <br>
-caso não de certo remova a configuração no arquivo `.gitconfig`
+ATENÇÃO: pode acontecer de ter mais de uma configuração como o `credential.helper` nesse caso remova a configuração no arquivo `.gitconfig`
 
 ****Remover username****
 ~~~
