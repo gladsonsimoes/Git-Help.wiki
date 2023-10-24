@@ -11,7 +11,7 @@ Manual do git para ajudar em projetos git
 ****Primeiros passos****
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b>Enviar um novo projeto para o Github </b></a>
 
-- #### <a href=""><b> Clonar projeto do Github </b></a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Clonar-Projeto-do-Github"><b> Clonar projeto do Github </b></a>
 
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Ignorar-Commits-gitignore"><b> Ignorar Alterações - gitignore </b></a>
 
