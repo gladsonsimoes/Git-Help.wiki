@@ -7,10 +7,12 @@ Requisitos:
 ---
 ### Enviando seu projeto no github:
 
-1 - Criar o repositório remoto no github para guardar seu projeto ( quando for criar não adicione o README e o .gitignore )
+1 - Criar o repositório remoto no github para guardar seu projeto <b> ( crie sem o README.md e o .gitignore , se caso criou terá que ser feito o git clone) </b>
 
-2 - Abra o terminal e selecione o diretório raiz do seu projeto em seu dispositivo e inicialize como repositório git com o comando `git init`
-
+2 - Abra o terminal e selecione o diretório raiz do seu projeto em seu dispositivo e inicialize como repositório git: 
+~~~
+git init
+~~~
 4 - copie a url do repositório criado no github e cole depois do comando `git remote` , como no exemplo:
 ~~~
 git remote https://github.com/userName/repository
