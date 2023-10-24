@@ -2,8 +2,8 @@ Nesta página veremos como enviar seu projeto local que você tem para o github,
 
 ---
 Requisitos:
-- Ter a ultima versão do git instalado em seu dispositivo
-- Ter adicionado sua conta git , <a href="https://github.com/gladsonsimoes/Git/wiki/Adicionar-sua-conta-no-git"> veja como adicionar sua conta no git </a>
+- Ter a ultima versão do git instalado em seu dispositivo , <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Instalar-Git"> Instalação do Git </a>
+- Ter adicionado sua conta git , <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Adicionar-conta-no-git"> veja como adicionar sua conta no git </a>
 
 ---
 ### Enviando seu projeto no github:
