@@ -2,12 +2,12 @@
 
 1 - adicionar arquivos 
 
-Adicionar todos os arquivos
+- Adicionar todos os arquivos
 ~~~
 git add .
 ~~~
 
-Adicionar somente de um arquivo em especifico
+- Adicionar somente de um arquivo em especifico
 ~~~
 git add arquive
 ~~~
