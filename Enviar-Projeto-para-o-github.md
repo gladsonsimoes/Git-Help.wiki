@@ -38,4 +38,4 @@ git commit -m "first commit"
 git push -u origin main
 ~~~
 
-9 - na autenticação Coloque seu username e sua senha <b> (a senha tem que ser o <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token">criado o token </a> no github ) </b>
+9 - na autenticação Coloque seu username e sua senha <b> (a senha tem que ser o token criado no github , <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token">como criar token no github </a>) </b>
