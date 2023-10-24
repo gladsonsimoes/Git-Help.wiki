@@ -21,14 +21,18 @@ git config --list
 - user.email deve estar com o email que está no github para receber os commits
 ---
 ****4. Salvar credential caso peça username e senha**** 
-Salvar de forma permanente
+
+quando for realizar seu `git push` ou `git clone` irá pedir seu username e senha ( a senha é um token que tem que ser criado ), para que possa ser salvo e não ficar pedindo toda hora seu <b> userName </b> e sua senha você pode fazer assim: 
+
+Salvar de forma permanente (recomendável para seu computador pessoal)
 ~~~
 git config --global credential.helper store
 ~~~
 
-Salvar de forma temporária
+ou
+
+Salvar de forma temporária (recomendável para salvar temporariamente)
 ~~~
 git config credential.helper 'cache --timeout=600'
 ~~~
-
-quando for realizar seu `git push` ou `git clone` irá pedir seu username e senha ( a senha é um token que tem que ser criado )
+Obs: esse comando acima salva em 600 segundos ou seja a credencial será salva em 10min para pedir outra autenticação novamente
