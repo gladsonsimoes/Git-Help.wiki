@@ -4,10 +4,10 @@ Atualmente o github retirou do metódo de autenticação a senha , agora para fa
 
 2 - Crie o token em <b> Generate new token (classic) </b>
 
-3 - Coloque o nome , expiração do token e marque a opção <b> repo </b>
+3 - Coloque o nome , expiração do token e marque a opções da caixinha igual abaixo:
 <br>
+![image](https://github.com/gladsonsimoes/Git-Help/assets/99969693/d910ba8b-c7de-4197-8acc-0c9404451ebd)
 
-![Captura de tela de 2023-10-09 21-30-08](https://github.com/gladsonsimoes/Git/assets/99969693/876009d5-ece5-4512-b930-fcc79c3690cc)
 
 4 - Depois com a barra de rolagem no final da página e clique em <b> Generate token </b>
 <br>
