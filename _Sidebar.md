@@ -8,7 +8,7 @@
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token"> Criar Token no github </a>
 ---
 ****Primeiros passos****
-- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b> Enviando um projeto local para o Github </b></a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Enviar-Projeto-para-o-github"><b> Enviando um projeto local para o Github</b></a>
 
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Clonar-Projeto-do-Github"><b> Clonando seu projeto do Github </b></a>
 
