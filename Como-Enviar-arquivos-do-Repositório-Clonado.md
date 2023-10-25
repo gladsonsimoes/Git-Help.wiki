@@ -1,6 +1,6 @@
 ## Enviando Alteração do Projeto Clonado 
 
-***1 - Verificar se alterações do repositório clonado está de acordo com remoto****
+****1 - Verificar se alterações do repositório clonado está de acordo com remoto****
 
 Baixar as alterações remotas de todas as branches
 ~~~
