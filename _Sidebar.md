@@ -8,6 +8,7 @@
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Salvar-credenciais-no-git"> Definir salvamento de credencial </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criar-Token"> Criar Token no github </a>
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Remover-Configuracao-git"> Remover configurações do git </a>
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Comandos"> Comandos Git </a>
 ---
 ****Primeiros passos****
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Criando-um-Reposit%C3%B3rio-remoto-no-Github"> Criando repositório no github </a>
