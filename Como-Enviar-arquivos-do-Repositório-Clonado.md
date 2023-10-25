@@ -7,7 +7,7 @@ Baixar as alterações remotas de todas as branches
 git pull --all
 ~~~
 
-Baixar as alterações remotas da branch escolhida
+Baixar as alterações remotas da branch especifica
 ~~~
 git pull origin nameBranch
 ~~~
