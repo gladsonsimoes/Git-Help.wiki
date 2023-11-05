@@ -17,7 +17,7 @@ git revert <hash do commit>
 
 Depois irá pedir para confirmar:
 
-No linux: `crtl + o` > `Enter` > `crtl + x`
+No linux:  para escrever: `crtl + o`, confirmar:  `Enter` , sair da tela: `crtl + x`
 
 
 Depois de reverter irá aparecer uma mensagem no console que você pode sair com o shif + q 
