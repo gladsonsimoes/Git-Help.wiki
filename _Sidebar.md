@@ -19,6 +19,8 @@
 
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Como-Enviar-arquivos-do-Reposit%C3%B3rio-Clonado">  Enviando alterações do seu projeto clonado para o github </a>
 
+- #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Desfazer-Altera%C3%A7%C3%B5es"> Desfazer Alterações </a>
+
 - #### <a href="https://github.com/gladsonsimoes/Git-Help/wiki/Ignorar-Commits-gitignore"><b> Ignorando Alterações - gitignore </b></a>
 
 
