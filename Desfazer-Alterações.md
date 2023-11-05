@@ -1,6 +1,6 @@
 Reverter alteração do commit:
 
-no terminal git digite:
+1 - no terminal git digite:
 ~~~
 git log --oneline
 ~~~
@@ -10,14 +10,15 @@ irá aparecer:
 
 para sair dessa tela do terminal digite `:q`
 
-depois de ver o ultimo commit e o seu hash (código amarelo na imagem) utilize:
+
+2 - depois de ver o ultimo commit e o seu hash (código amarelo na imagem) utilize:
 ~~~
 git revert <hash do commit>
 ~~~
 
-Depois irá pedir para confirmar:
+3 - Depois irá pedir para confirmar:
 
 No linux:  para escrever: `crtl + o`, confirmar:  `Enter` , sair da tela: `crtl + x`
 
 
-Depois de reverter irá aparecer uma mensagem no console que você pode sair com o shif + q 
+<!-- Depois de reverter irá aparecer uma mensagem no console que você pode sair com o shif + q -->
