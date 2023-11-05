@@ -14,11 +14,14 @@ Requisitos:
 ~~~
 git init
 ~~~
-3 - adicione todos os arquivos do seu projeto:
+3 - adicione o arquivo do seu projeto:
 ~~~
 git add arquive
 ~~~
-se caso for todos os arquives utilize: `git add .`
+ou se for para todos os arquivos utilize: 
+~~~
+git add .
+~~~
 
 
 4 - confirme os arquivos adicionados e coloque a mensagem do commit
