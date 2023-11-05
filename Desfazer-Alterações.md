@@ -15,4 +15,9 @@ depois de ver o ultimo commit e o seu hash (código amarelo na imagem) utilize:
 git revert <hash do commit>
 ~~~
 
+Depois irá pedir para confirmar:
+
+No linux: `crtl + o` > `Enter` > `crtl + x`
+
+
 Depois de reverter irá aparecer uma mensagem no console que você pode sair com o shif + q 
