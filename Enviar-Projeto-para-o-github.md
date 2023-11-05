@@ -10,10 +10,12 @@ Requisitos:
 
 1 - Criar o repositório remoto no github para guardar seu projeto <b> ( NÃO crie o `README.md` e `.gitignore` , se caso criou terá que ser feito o git clone) </b>
 
+
 2 - Abra o terminal e selecione o diretório raiz do seu projeto em seu dispositivo e inicialize como repositório git: 
 ~~~
 git init
 ~~~
+
 3 - adicione o arquivo do seu projeto:
 ~~~
 git add arquive
@@ -22,7 +24,6 @@ ou se for para todos os arquivos utilize:
 ~~~
 git add .
 ~~~
-
 
 4 - confirme os arquivos adicionados e coloque a mensagem do commit
 ~~~
@@ -34,10 +35,12 @@ git commit -m "first commit"
 git branch -M main
 ~~~
 
+
 6 - copie a url do repositório criado no github e cole depois do comando `git remote` , como no exemplo:
 ~~~
 git remote add origin https://github.com/userName/repository
 ~~~
+
 
 7 - Envie a confirmação dos arquivos para o github:
 ~~~
