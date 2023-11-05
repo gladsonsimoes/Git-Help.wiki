@@ -4,8 +4,11 @@ no terminal git digite:
 ~~~
 git log --oneline
 ~~~
+irá aparecer:
 
-depois de ver o ultimo commit e o seu hash utilize:
+![image](https://github.com/gladsonsimoes/Git-Help/assets/99969693/e5a90931-c4e3-4c47-b5b9-e0b530f80e0f)
+
+depois de ver o ultimo commit e o seu hash (código amarelo na imagem) utilize:
 ~~~
 git revert <hash do commit>
 ~~~
