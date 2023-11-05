@@ -95,6 +95,25 @@ git add -A
 </div>
 <hr>
 
+<!-- GIT RESET -->
+<div>
+<h2 align="center"> git reset </h2>  
+<div align="center"><b> remover arquivos adicionados pelo `git add` </b></div><br>
+<br>
+
+Remover todos os arquivos: 
+
+~~~git          
+git reset .
+~~~
+
+Remover um arquivo em especifico
+~~~git
+git reset arquiveName
+~~~
+
+<hr>
+
 <!-- GIT COMMIT -->
 <div>
 
