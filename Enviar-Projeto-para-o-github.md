@@ -14,9 +14,16 @@ Requisitos:
 ~~~
 git init
 ~~~
-4 - copie a url do repositório criado no github e cole depois do comando `git remote` , como no exemplo:
+3 - adicione todos os arquivos do seu projeto:
 ~~~
-git remote https://github.com/userName/repository
+git add arquive
+~~~
+se caso for todos os arquives utilize: `git add .`
+
+
+4 - confirme os arquivos adicionados e coloque a mensagem do commit
+~~~
+git commit -m "first commit"
 ~~~
 
 5 - crie a branch main:
@@ -24,17 +31,12 @@ git remote https://github.com/userName/repository
 git branch -M main
 ~~~
 
-6 - adicione todos os arquivos do seu projeto:
+6 - copie a url do repositório criado no github e cole depois do comando `git remote` , como no exemplo:
 ~~~
-git add .
-~~~
-
-7 - confirme os arquivos adicionados 
-~~~
-git commit -m "first commit"
+git remote add origin https://github.com/userName/repository
 ~~~
 
-8 - Envie a confirmação dos arquivos para o github:
+7 - Envie a confirmação dos arquivos para o github:
 ~~~
 git push -u origin main
 ~~~
